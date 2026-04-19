@@ -53,6 +53,7 @@ A full-stack clothing e-commerce web application built with **FastAPI** (Python)
 
 ## 📁 Project Structure
 
+```
 clothing_store/
 │
 ├── backend/
@@ -120,7 +121,7 @@ clothing_store/
 │   ├── App.jsx
 │   └── main.jsx
 └── package.json
-
+```
 ---
 
 ## ⚙️ Setup & Installation

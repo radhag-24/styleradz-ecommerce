@@ -1,2 +1,7 @@
 *.pyc
 .DS_Store
+
+.env
+backend/.env
+venv/
+node_modules/
