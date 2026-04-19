@@ -1,0 +1,345 @@
+.checkout-page {
+  min-height: 100vh;
+  background: #0f0f0f;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+.checkout-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.checkout-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.checkout-title span {
+  color: #ff2e63;
+  text-shadow: 0 0 15px #ff2e63;
+}
+
+/* Loading */
+.checkout-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 40vh;
+  gap: 1rem;
+  color: #888;
+}
+
+.checkout-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid rgba(255, 46, 99, 0.2);
+  border-top-color: #ff2e63;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Grid */
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.checkout-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Card */
+.checkout-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.checkout-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+/* Hint */
+.checkout-hint {
+  color: #666;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.checkout-hint span {
+  color: #08d9d6;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.checkout-hint span:hover {
+  color: #fff;
+}
+
+/* Form */
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.checkout-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.checkout-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.checkout-field label {
+  color: #888;
+  font-size: 0.78rem;
+}
+
+.checkout-field input,
+.checkout-field textarea {
+  padding: 0.7rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.88rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.checkout-field input:focus,
+.checkout-field textarea:focus {
+  border-color: #ff2e63;
+  box-shadow: 0 0 8px rgba(255, 46, 99, 0.2);
+}
+
+/* Payment */
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.payment-option:hover {
+  border-color: rgba(255, 46, 99, 0.3);
+  background: rgba(255, 46, 99, 0.05);
+}
+
+.payment-option.active {
+  border-color: #ff2e63;
+  background: rgba(255, 46, 99, 0.08);
+  color: #fff;
+}
+
+.payment-icon {
+  font-size: 1.2rem;
+}
+
+.payment-radio {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  margin-left: auto;
+  transition: 0.2s;
+}
+
+.payment-radio.selected {
+  border-color: #ff2e63;
+  background: #ff2e63;
+  box-shadow: 0 0 8px rgba(255, 46, 99, 0.5);
+}
+
+/* Order Items */
+.checkout-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.checkout-item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.checkout-item img {
+  width: 60px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.checkout-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.checkout-item-name {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.checkout-item-category {
+  color: #08d9d6;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.checkout-item-price {
+  color: #ff2e63;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Summary */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  color: #888;
+  font-size: 0.88rem;
+  padding: 0.4rem 0;
+}
+
+.summary-free {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.summary-shipping-note {
+  color: #08d9d6;
+  font-size: 0.78rem;
+  text-align: center;
+  background: rgba(8, 217, 214, 0.08);
+  padding: 0.5rem;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+}
+
+.summary-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.06);
+  margin: 0.75rem 0;
+}
+
+.summary-total-row {
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.place-order-btn {
+  width: 100%;
+  padding: 0.9rem;
+  background: linear-gradient(45deg, #ff2e63, #08d9d6);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.place-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(255, 46, 99, 0.4);
+}
+
+/* Success */
+.checkout-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.success-icon {
+  font-size: 4rem;
+}
+
+.checkout-success h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.checkout-success p {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.checkout-success strong {
+  color: #08d9d6;
+}
+
+.checkout-success button {
+  padding: 0.85rem 2.5rem;
+  background: linear-gradient(45deg, #ff2e63, #08d9d6);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: 0.3s;
+}
+
+.checkout-success button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(255, 46, 99, 0.4);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .checkout-grid { grid-template-columns: 1fr; }
+  .checkout-form-row { grid-template-columns: 1fr; }
+}
